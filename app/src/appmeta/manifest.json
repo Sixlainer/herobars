@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.sixlainer.herobars",
+  "name": "Hero Bars",
+  "version": "1.0.0",
+  "api_version": "27.15.0",
+  "description": "Level, XP and money of your game character",
+  "author": "Sixlainer"
+}

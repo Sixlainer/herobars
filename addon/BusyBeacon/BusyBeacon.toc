@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: BusyBeacon
+## Notes: Shows level, experience, gold, class and faction as a thin color strip at the bottom edge of the screen for an external display. /busybeacon
+## Version: 1.0
+
+BusyBeacon.lua
