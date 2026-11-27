@@ -3,19 +3,21 @@
 A character card for World of Warcraft on the [BUSY Bar](https://busy.app): faction, class and level,
 XP to the next level and the money in your bags, on the 72×16 LED display on your desk.
 
-![Hero Bars running its demo on a BUSY Bar](media/demo.gif)
+[![Hero Bars on a BUSY Bar next to the game](media/demo.gif)](media/demo.mp4)
 
-The demo above was recorded from the display of a real BUSY Bar.
+The same clip [as a video](media/demo.mp4).
 
 | | |
 |---|---|
-| <img src="app/screenshots/card.png" width="360" alt="Character card"> | Class, level, XP and money |
-| <img src="app/screenshots/xp-gain.png" width="360" alt="XP gain"> | An XP gain grows the bar |
-| <img src="app/screenshots/money.png" width="360" alt="Money"> | Money rolls to its new value |
-| <img src="app/screenshots/level-up.png" width="360" alt="Level up"> | A new level takes the whole display |
-| <img src="app/screenshots/dead.png" width="360" alt="Dead"> | Dead |
-| <img src="app/screenshots/ghost.png" width="360" alt="Ghost"> | Released |
-| <img src="app/screenshots/waiting.png" width="360" alt="Waiting"> | No game running |
+| <img src="media/card.png" width="360" alt="Character card"> | Class, level, XP and money |
+| <img src="media/xp-gain.gif" width="360" alt="XP gain"> | An XP gain grows the bar |
+| <img src="media/money.gif" width="360" alt="Money"> | Money rolls to its new value |
+| <img src="media/level-up.gif" width="360" alt="Level up"> | A new level takes the whole display |
+| <img src="media/dead.gif" width="360" alt="Dead"> | Dead |
+| <img src="media/ghost.gif" width="360" alt="Ghost"> | Released |
+| <img src="media/waiting.png" width="360" alt="Waiting"> | No game running |
+
+The screens above were recorded from the display of a real BUSY Bar.
 
 Hero Bars is a fan project. It is not affiliated with or endorsed by Blizzard Entertainment.
 World of Warcraft is a trademark of Blizzard Entertainment, Inc. All artwork in this repository is original.
