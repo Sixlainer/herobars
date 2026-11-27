@@ -15,7 +15,7 @@ The same clip [as a video](media/demo.mp4).
 | <img src="media/level-up.gif" width="360" alt="Level up"> | A new level takes the whole display |
 | <img src="media/dead.gif" width="360" alt="Dead"> | Dead |
 | <img src="media/ghost.gif" width="360" alt="Ghost"> | Released |
-| <img src="media/waiting.png" width="360" alt="Waiting"> | No game running |
+| <img src="media/waiting.gif" width="360" alt="Waiting"> | No game running |
 
 The screens above were recorded from the display of a real BUSY Bar.
 
@@ -52,6 +52,23 @@ An addon cannot open a network connection or write a file while the game runs, s
 3. **`app`**, the BUSY Bar app. It asks the companion a few times a second and draws the card.
 
 The BUSY Bar cannot accept incoming connections, which is why the app polls the companion rather than the other way round.
+
+### The strip
+
+This is what the addon draws, enlarged, for a level 23 Horde hunter with 12 gold in the bags:
+
+![The strip of coloured blocks, enlarged, with its parts marked](media/strip.png)
+
+Every block is one of eight colours, so it carries three bits. The first eight blocks are a fixed pattern by which
+the companion finds the strip and measures the size of a block. The next 56 carry 21 bytes of data, ending in a checksum.
+The last one marks the end. In the game the strip is four pixels high and sits in the bottom right corner, where it
+covers nothing you need. `/busybeacon` hides it.
+
+Why it has to be there: the game keeps addons in a sandbox. An addon cannot open a network connection, cannot start
+or talk to another program, and cannot write a file when it wants to; what it saves is written out only when the
+interface reloads or the character logs out. That leaves nothing to read a live XP bar from. The one thing an addon is
+free to do at any moment is draw on the screen, so the screen is the channel: the addon draws the numbers, and the
+companion reads them back from a screenshot. Remove the strip and the BUSY Bar has no way to learn what happens in the game.
 
 ## Hero Bars for macOS
 
