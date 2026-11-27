@@ -20,6 +20,8 @@ The app shows data from the game, so it needs two more pieces on the Mac that ru
 - an addon that draws the character's data as a thin strip of coloured blocks at the edge of the game window;
 - Hero Bars for macOS, a menu bar app that reads the strip from a screenshot of the game window and serves it on your local network. It also installs the addon for you.
 
+Tested only with WoW Forever; other editions of the game have not been tried.
+
 There is nothing to set up on the BUSY Bar: Hero Bars for macOS finds it on the network and connects the two by itself. If your BUSY Bar's HTTP API is protected by a password, enter the address shown by the Mac app in this app's settings instead. The data stays on your local network.
 
 ## Use at your own risk

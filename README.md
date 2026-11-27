@@ -116,6 +116,8 @@ and you can [build it yourself](#building-the-companion) instead of downloading 
 
 You need a BUSY Bar on the same Wi-Fi network as the Mac that runs the game.
 
+Hero Bars has been tested only with WoW Forever. It has not been tried with other editions of the game.
+
 ### 1. Hero Bars for macOS
 
 Download `HeroBars-macos.zip` from the [latest release](https://github.com/Sixlainer/herobars/releases/latest),
